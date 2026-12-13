@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastScraped": "2026-12-06T16:52:04Z",
+    "lastScraped": "2026-12-13T23:31:29Z",
     "totalPapers": 12,
     "verifiedPapers": 12,
     "unverifiedPapers": 0,
@@ -150,7 +150,7 @@
       "test_number": 1,
       "school": "PiXL Pack 1",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -161,7 +161,7 @@
       "test_number": 2,
       "school": "PiXL Pack 2",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -172,7 +172,7 @@
       "test_number": 3,
       "school": "PiXL Pack 3",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -183,7 +183,7 @@
       "test_number": 4,
       "school": "PiXL Pack 4",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -194,7 +194,7 @@
       "test_number": 5,
       "school": "PiXL Pack 5",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -205,7 +205,7 @@
       "test_number": 6,
       "school": "PiXL Pack 6",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -216,7 +216,7 @@
       "test_number": null,
       "school": "St Clare's Primary School",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -227,7 +227,7 @@
       "test_number": 10,
       "school": "Churchfields Junior School",
       "source": "known",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-13",
       "verified": false,
       "error": "Remote end closed connection without response"
     }
